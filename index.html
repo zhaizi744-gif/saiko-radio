@@ -293,7 +293,7 @@ footer small{color:var(--faint)}
     <details id="allDetails">
       <summary>
         <span class="all-title"><span class="moonmark">☾</span>全曲一覧</span>
-        <span class="all-note">全54曲（Spotify配信27曲・Suno公開曲27曲）・探したいときだけ、そっと開いてください</span>
+        <span class="all-note">全55曲（Spotify配信28曲・Suno公開曲27曲）・探したいときだけ、そっと開いてください</span>
         <span class="chev" aria-hidden="true">▾</span>
       </summary>
       <div class="all-body">
@@ -442,7 +442,9 @@ var SONGS = [
  {t:"ボウサンノバアサン",tags:["さいこな夜"],lyric:null,su:"https://suno.com/song/d389022c-0cc2-46b6-952c-803fe954d1c7",
   dj:"ボウサンノバアサン。カタカナのタイトルがもう曲です。説明は曲に任せます。"},
  {t:"ただ在る",tags:["哲学な夜"],lyric:null,su:"https://suno.com/song/3277915c-7d9f-4629-8af5-a87122de132c",
-  dj:"ただ在る。それだけのタイトルで、哲学な夜の棚に置きます。聴き終わったら、早く寝なさい。"}
+  dj:"ただ在る。それだけのタイトルで、哲学な夜の棚に置きます。聴き終わったら、早く寝なさい。"},
+ {t:"雑踏のプリズム",tags:["哲学な夜","蒼い夜"],lyric:null,sp:"https://open.spotify.com/track/1fnG2ed8nZjGel6XnegyJK",
+  dj:"次は、雑踏のプリズム。12月19日に出たばかりの新曲です。人混みの中で光が分かれていくみたいなタイトル。今夜の棚に置いておきますね。聴いたら、早く寝てください。"}
 ];
 
 var saved = {};
@@ -654,7 +656,7 @@ document.getElementById("dayName").textContent=DAYS[now.getDay()];
 document.title="さいこの"+DAYS[now.getDay()]+"は早く寝ナイト💕";
 var WD=["日","月","火","水","木","金","土"];
 document.getElementById("dateLine").textContent=
-  now.getFullYear()+"年"+(now.getMonth()+1)+"月"+now.getDate()+"日（"+WD[now.getDay()]+"）の夜 ・ 全54曲";
+  now.getFullYear()+"年"+(now.getMonth()+1)+"月"+now.getDate()+"日（"+WD[now.getDay()]+"）の夜 ・ 全55曲";
 
 /* rotating lyric lines (verified lines only) */
 var LINES=SONGS.filter(function(s){return s.lyric});
