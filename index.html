@@ -675,6 +675,10 @@ setInterval(function(){
 var start=new Date(now.getFullYear(),0,0);
 var doy=Math.floor((now-start)/86400000);
 var tonight=SONGS[doy%SONGS.length];
+/* Christmas special: 2026-12-24 / 12-25 only, then back to rotation */
+var SPECIAL={"2026-12-24":"Snowy Hello","2026-12-25":"雪がやむまでそばにいて"};
+var _key=now.getFullYear()+"-"+String(now.getMonth()+1).padStart(2,"0")+"-"+String(now.getDate()).padStart(2,"0");
+if(SPECIAL[_key]){var _sp=SONGS.filter(function(s){return s.t===SPECIAL[_key]})[0]; if(_sp) tonight=_sp;}
 var tc=document.getElementById("tonightCard");
 tc.innerHTML=cardHtml(tonight); bindSave(tc);
 
